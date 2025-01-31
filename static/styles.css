@@ -1,0 +1,91 @@
+st-emotion-cache-1bz1fz9.eczjsme16{
+    margin-top:80%;
+    font-size:20px;
+    }
+.st-emotion-cache-7yuw0e.e16edly10{
+    font-size:20px;
+    padding:5px;
+    }
+.card_details{
+font-family: "Monospace";
+}
+[data-testid="stVerticalBlockBorderWrapper"] div div div div div div img {
+border-radius: 10px;
+}
+
+[data-testid="stSidebarNavItems"]{
+
+    padding-top: 250px;
+}
+
+[data-testid="stIconMaterial"]{
+    margin-left: -10px;
+    font-size: 30px;
+}
+
+#adil-faizan{
+text-align: center;
+}
+#data-scientist-and-machine-learning-engineer{
+text-align: center;
+}
+
+
+.st-emotion-cache-1r6slb0.e1f1d6gn3{
+    border-radius:10px;
+    padding:10px;
+    background-color: #262730;
+}
+.st-emotion-cache-1r6slb0 {
+    width:none
+
+}
+
+.st-emotion-cache-1kyxreq.e115fcil2{
+justify-content: center;
+}
+
+.block-container.st-emotion-cache-13ln4jf.ea3mdgi5{
+max-width:none;
+}
+
+
+.chat-row {
+    display: flex;
+    margin: 5px;
+    width: 100%;
+}
+
+.row-reverse {
+    flex-direction: row-reverse;
+}
+
+.chat-bubble {
+    font-family: "Source Sans Pro", sans-serif, "Segoe UI", "Roboto", sans-serif;
+    border: 1px solid transparent;
+    padding: 5px 10px;
+    margin: 0px 7px;
+    max-width: 70%;
+}
+
+.ai-bubble {
+    background: linear-gradient(135deg, rgb(3 56 43) 0%, rgb(23 54 95) 100%);
+    border-radius: 10px;
+    color: white;
+}
+
+.human-bubble {
+    background: linear-gradient(135deg, rgb(0, 178, 255) 0%, rgb(0, 106, 255) 100%); 
+    color: white;
+    border-radius: 20px;
+}
+
+.chat-icon {
+    border-radius: 5px;
+}
+
+.st-emotion-cache-yw8pof{
+    width: 100%;
+    padding: 6rem 1rem 10rem;
+    max-width: 90rem;
+                } 
