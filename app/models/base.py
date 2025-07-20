@@ -8,11 +8,13 @@ from langchain.memory import ConversationBufferMemory
 MODEL_NAME = "gpt-3.5-turbo"
 
 class Llm:
+
+    llm=ChatOpenAI()
     def __init__(self, domain, model_name=MODEL_NAME):
         self.model_name = model_name
         self.domain_prompt = domain
         
-        __llm = ChatOpenAI(model=model_name, openai_api_key=st.secrets["open_ai_key"])
+        Llm.llm = ChatOpenAI(model=model_name, openai_api_key=st.secrets["open_ai_key"])
         
         self.__prompt = PromptTemplate(
             input_variables=["chat_history", "user_input"],
@@ -24,7 +26,7 @@ class Llm:
         self.conversation_chain = ConversationChain(
             memory=self.__memory, 
             prompt=self.__prompt, 
-            llm=__llm,
+            llm=Llm.llm,
             input_key="user_input",
             output_key="response"
         )

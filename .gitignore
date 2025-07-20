@@ -172,3 +172,4 @@ cython_debug/
 .streamlit
 .idea
 main.ipynb
+r.txt
